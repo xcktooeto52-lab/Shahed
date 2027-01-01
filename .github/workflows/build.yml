@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o shahed_mod_source.zip
+      - run: sed -i 's/1.16.5+build.10/1.16.5+build.8/' build.gradle
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
